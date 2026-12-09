@@ -1,20 +1,20 @@
 {
-  "name": "vmware_fusion_py",
-  "package": "vmware-fusion-py",
-  "version": "1.0.0",
-  "title": "مكتبة vmware_fusion_py — مكتبة vmware_fusion_py للغة APL للغة APL",
-  "description": "مكتبة vmware_fusion_py للغة APL. كلمات عربية للغة APL تلف حزمة vmware_fusion_py.",
-  "entry": "vmware_fusion_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "vmware-fusion-py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "vmware_fusion_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-vmware_fusion_py"
+ "name": "vmware_fusion_py",
+ "package": "vmware-fusion-py",
+ "version": "1.0.0",
+ "title": "مكتبة vmware_fusion_py للغة APL",
+ "description": "مكتبة vmware_fusion_py للغة APL. كلمات عربية للغة APL تلف حزمة vmware_fusion_py.",
+ "entry": "vmware_fusion_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "vmware-fusion-py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "vmware_fusion_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-vmware_fusion_py"
 }
