@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة vmware_fusion_py للغة APL
 
 مكتبة vmware_fusion_py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vmware_fusion_py`.
